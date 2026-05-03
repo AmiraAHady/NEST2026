@@ -1,0 +1,34 @@
+Lab: Build TicketDesk — Simple Ticket System (NestJS)
+Goal
+
+App Requirements
+1. Environment Setup
+App name and port must come from .env
+App running at http://localhost:PORT
+
+Each ticket should include:
+id
+title
+description
+status (open, in-progress, closed)
+priority
+reporter
+assignee
+createdAt
+updatedAt
+
+3. CRUD Operations
+You must implement:
+Create ticket
+Get all tickets
+Get ticket by id
+Update ticket
+Delete ticket
+
+5. Architecture Rules
+Create a Tickets Module
+Controller handles requests only
+Service handles all logic
+Use dependency injection
+Install @nestjs/config
+Setup .env file
