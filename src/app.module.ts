@@ -5,7 +5,7 @@ import { AuthModule } from './modules/auth/auth.module';
 import { ProductsModule } from './modules/products/products.module';
 import { OrderModule } from './modules/orders/order.module';
 import { ConfigModule } from '@nestjs/config';
-
+import { UsersModule } from './modules/users/users.module';
 
 @Module({
   imports: [
@@ -15,6 +15,7 @@ import { ConfigModule } from '@nestjs/config';
     AuthModule,
     ProductsModule,
     OrderModule,
+    UsersModule,
   ],
   controllers: [AppController],
   providers: [AppService],
